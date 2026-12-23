@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title>Blackjack</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Blackjack but made by a junior developer in about 3 hours</h1>
+    <h3>Dealer's Hand</h3>
+    <div class="hand dealerhand">
+        <div class="card">
+            <p>A♥</p>
+        </div>
+        <div class="card">
+            <p>K♦</p>
+        </div>
+    </div>
+    <h3>Your Hand</h3>
+    <div class="hand playerhand">
+        <div class="card">
+            <p>3♣</p>
+        </div>
+        <div class="card">
+            <p>8♠</p>
+        </div>
+    </div>
+    <div class="horiz">
+        <button type="button" onclick="Hit()">Hit</button>
+        <button type="button" onclick="Stand()">Stand</button>
+    </div>
+    <div>
+        <button type="button" onclick="startGame()">New Game</button>
+    </div>
+    <div class="result"><p>Start a new game!</p></div>
+</body>
