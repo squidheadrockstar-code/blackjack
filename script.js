@@ -57,6 +57,7 @@ let dealerhand = [];
 let gameover = true;
 
 function startGame() {
+    deck = resetDeck
     dealerhand = [draw(), draw()];
     playerhand = [draw(), draw()];
     updateHands();
